@@ -1,0 +1,24 @@
+{
+  "story_slug": "aakhiri-safar",
+  "visual_style": "Stylized 3D CGI animation, dark cinematic Pixar-inspired horror aesthetic, volumetric night fog, cold moonlight, dramatic headlight beams, high-contrast rim lighting, 9:16 vertical framing",
+  "characters": [
+    {
+      "id": "rahul",
+      "name": "Rahul",
+      "age_range": "24-27 years old, young Indian man",
+      "face_and_hair": "Sharp features, messy dark black hair, worried expressive brown eyes",
+      "body_type": "Lean build",
+      "clothing": "Black leather riding jacket over a dark gray hoodie, dark jeans, black riding boots, open-face matte black helmet resting on the handlebar when stopped",
+      "distinctive_props": "Dark matte-black commuter motorcycle with a dim round headlight; black smartphone with glowing screen showing 'No Service' and '12:15 AM'"
+    },
+    {
+      "id": "aakhiri_safar_bus",
+      "name": "The Haunted Bus (आखिरी सफर)",
+      "age_range": "1970s-era dilapidated Indian transport bus",
+      "face_and_hair": "N/A",
+      "body_type": "Tall rusted metal frame, cracked windshield, peeling faded red-and-cream paint",
+      "clothing": "Covered in grime, moss, and dark scratches",
+      "distinctive_props": "Two eerie dim amber headlights piercing through thick fog; faded Devanagari signboard above the windshield reading 'आखिरी सफर'"
+    }
+  ]
+}

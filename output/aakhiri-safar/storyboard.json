@@ -1,0 +1,69 @@
+{
+  "story_slug": "aakhiri-safar",
+  "title_hi": "आखिरी सफर",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "narrator_voice_profile": "Deep, clear, scary male Hindi narrator (single voice across all scenes)",
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "timestamp_start": "00:00",
+      "timestamp_end": "00:06",
+      "duration_sec": 6,
+      "narration_hi": "रात के ठीक 12 बजकर 15 मिनट हो रहे थे। चारों तरफ घना अंधेरा था। सड़क पर दूर-दूर तक कोई दिखाई नहीं दे रहा था।",
+      "visual_prompt": "Stylized 3D CGI horror animation, 9:16 vertical. A deserted, fog-choked Indian highway at 12:15 AM surrounded by dark silhouettes of gnarled trees. Pitch-black night sky, cold blue moonlight barely piercing thick swirling mist, completely empty wet asphalt road stretching into darkness.",
+      "camera": "Slow eerie high-angle push-in down the empty fog-covered road",
+      "lighting": "Cold dim blue moonlight, heavy volumetric night fog",
+      "mood": "Isolated, ominous",
+      "sound_cue": "Cold howling night wind, distant crickets abruptly stopping, low horror drone"
+    },
+    {
+      "scene_id": "scene_02",
+      "timestamp_start": "00:06",
+      "timestamp_end": "00:13",
+      "duration_sec": 7,
+      "narration_hi": "राहुल अपनी बाइक से घर लौट रहा था। तभी अचानक उसकी बाइक बंद हो गई।",
+      "visual_prompt": "Stylized 3D CGI horror animation, 9:16 vertical. Young Indian man Rahul (24-27, messy black hair, black leather riding jacket over dark gray hoodie, dark jeans) riding a matte-black motorcycle along the dark fog-covered road. Suddenly the motorcycle's round headlight flickers and dies completely, coasting to a stop in the middle of the pitch-black road.",
+      "camera": "Side-front tracking shot that slows to a sudden halt as the headlight dies",
+      "lighting": "Warm motorcycle headlight beam suddenly cutting out into cold blue darkness",
+      "mood": "Sudden tension, unease",
+      "sound_cue": "Motorcycle engine sputtering and dying, mechanical click, eerie silence"
+    },
+    {
+      "scene_id": "scene_03",
+      "timestamp_start": "00:13",
+      "timestamp_end": "00:19",
+      "duration_sec": 6,
+      "narration_hi": "उसने मोबाइल निकाला, लेकिन नेटवर्क गायब था।",
+      "visual_prompt": "Stylized 3D CGI horror animation, 9:16 vertical. Close-up on Rahul (black leather jacket, worried wide eyes) holding his smartphone in the dark. The bright phone screen illuminates his anxious face, displaying '12:15 AM' and 'No Signal / नेटवर्क नहीं है' with empty signal bars.",
+      "camera": "Tight over-the-shoulder / close-up shot focusing on Rahul's tense face and glowing phone screen",
+      "lighting": "Cool white-blue smartphone screen glow on Rahul's face against pitch-black background",
+      "mood": "Helpless, claustrophobic",
+      "sound_cue": "Soft phone button click, faint static hum, rising tense strings"
+    },
+    {
+      "scene_id": "scene_04",
+      "timestamp_start": "00:19",
+      "timestamp_end": "00:24",
+      "duration_sec": 5,
+      "narration_hi": "तभी पीछे से एक पुरानी बस आती दिखाई दी।",
+      "visual_prompt": "Stylized 3D CGI horror animation, 9:16 vertical. Rahul turns his head sharply looking back over his shoulder. Far behind him in the thick swirling fog, two dim eerie amber headlights emerge, illuminating the silhouette of a tall, rusted 1970s-style old bus slowly creeping forward.",
+      "camera": "Dramatic rack-focus from Rahul's shocked face to the approaching bus headlights in the fog",
+      "lighting": "Eerie piercing amber fog-lights cutting through dark mist, rim-lighting Rahul",
+      "mood": "Creepy, suspenseful",
+      "sound_cue": "Distant low rattling engine rumble, heavy metal creaking"
+    },
+    {
+      "scene_id": "scene_05",
+      "timestamp_start": "00:24",
+      "timestamp_end": "00:29",
+      "duration_sec": 5,
+      "narration_hi": "बस के ऊपर लिखा था... आखिरी सफर।",
+      "visual_prompt": "Stylized 3D CGI horror animation, 9:16 vertical. Chilling low-angle close-up of the dilapidated, rusted old red-and-cream haunted bus emerging from the fog with cracked windshield and empty dark driver seat. Above the windshield, a weathered glowing signboard clearly reads 'आखिरी सफर' in Hindi Devanagari letters.",
+      "camera": "Slow dramatic tilt-up to the rusted bus roof signboard 'आखिरी सफर'",
+      "lighting": "Dim flickering amber signboard light, cold mist, deep shadows inside the bus",
+      "mood": "Chilling climax, dread",
+      "sound_cue": "Loud screeching brakes, deep horror bass boom, abrupt eerie whisper fade-out"
+    }
+  ]
+}
